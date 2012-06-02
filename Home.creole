@@ -1,4 +1,4 @@
-= Technical roadmap =
+== Technical roadmap ==
 * Indicate when clicking the heart will close Deviant Love
 * Try to remove Chrome version's dependency on tabs permission
 
