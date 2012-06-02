@@ -1,0 +1,4 @@
+* Indicate when clicking the heart will close Deviant Love
+* Try to remove Chrome version's dependency on tabs permission
+
+Roadmap for user-facing items: [[http://deviantlovesoftware.deviantart.com/journal/Development-Roadmap-265474734]]
