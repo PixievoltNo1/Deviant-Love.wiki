@@ -1,5 +1,4 @@
 == Technical roadmap ==
-* Indicate when clicking the heart will close Deviant Love
 * Try to remove Chrome version's dependency on tabs permission
 * Have the scanner distinguish not-logged-in errors from other errors; the latter should be treated as communication errors
 
