@@ -8,11 +8,7 @@ Roadmap for user-facing items: [[http://deviantlovesoftware.deviantart.com/journ
 
 * Tighter integration between core.js and scanner.js
 ** scanner.js should provide promises for core.js
-** In Opera, it won't be possible for the window to directly contact backend.deviantart.com. Possible workarounds:
-*** Run scanner.js in the background page, and provide an emulated interface to core.js
-*** Provide a custom ajaxTrasport for jQuery
 * Options page displayed on deviantlovesoftware.deviantart.com
 ** The page should be able to tell the extension where to put the options
 * Default but optional panel interface on Firefox
 ** To load the panel: http://stackoverflow.com/q/6602321/707043
-* Probably the best way to implement the Opera interface would be a detachable popup, assuming iframing an extension page won't work
