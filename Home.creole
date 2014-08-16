@@ -1,6 +1,6 @@
 == Technical roadmap ==
 * In Firefox, move the use of detector.js to a pageMod
-** Make sure [[https://github.com/mozilla/addon-sdk/blob/master/lib/sdk/self.js|the self module]] exposes isPrivateBrowsingSupported == true
+** Make sure [[the self module|https://github.com/mozilla/addon-sdk/blob/master/lib/sdk/self.js]] exposes isPrivateBrowsingSupported == true
 * Convert the Chrome extension's background page to an event page
 ** Make it so the event page won't be awake as often
 * Have the scanner distinguish not-logged-in errors from other errors; the latter should be treated as communication errors
