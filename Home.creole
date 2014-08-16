@@ -1,5 +1,8 @@
 == Technical roadmap ==
-* Try to remove Chrome version's dependency on tabs permission
+* In Firefox, move the use of detector.js to a pageMod
+** Make sure [[https://github.com/mozilla/addon-sdk/blob/master/lib/sdk/self.js|the self module]] exposes isPrivateBrowsingSupported == true
+* Convert the Chrome extension's background page to an event page
+** Make it so the event page won't be awake as often
 * Have the scanner distinguish not-logged-in errors from other errors; the latter should be treated as communication errors
 
 Roadmap for user-facing items: [[http://deviantlovesoftware.deviantart.com/journal/Development-Roadmap-265474734]]
@@ -8,7 +11,5 @@ Roadmap for user-facing items: [[http://deviantlovesoftware.deviantart.com/journ
 
 * Tighter integration between core.js and scanner.js
 ** scanner.js should provide promises for core.js
-* Options page displayed on deviantlovesoftware.deviantart.com
-** The page should be able to tell the extension where to put the options
 * Default but optional panel interface on Firefox
 ** To load the panel: http://stackoverflow.com/q/6602321/707043
