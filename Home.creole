@@ -1,8 +1,6 @@
 == Technical roadmap ==
 * In Firefox, move the use of detector.js to a pageMod
 ** Make sure [[the self module|https://github.com/mozilla/addon-sdk/blob/master/lib/sdk/self.js]] exposes isPrivateBrowsingSupported == true
-* Convert the Chrome extension's background page to an event page
-** Make it so the event page won't wake up as often
 * Have the scanner distinguish not-logged-in errors from other errors; the latter should be treated as communication errors
 * Resolution independence
 ** Chrome won't load SVG icons specified by the manifest, but will for API calls (source: [[https://code.google.com/p/chromium/issues/detail?id=29683]])
