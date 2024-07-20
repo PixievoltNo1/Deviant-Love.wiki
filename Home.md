@@ -1,0 +1,1 @@
+[Changelog](/PixievoltNo1/Deviant-Love/wiki/Changelog)
